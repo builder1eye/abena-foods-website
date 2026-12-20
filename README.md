@@ -14,10 +14,10 @@ BCPC201 Group Project — Static website built with HTML, CSS, and JavaScript.
 
 ## Team & Credits
 - Repository: `builder1eye/abena-foods-website`
-- Group: Group [4] ([GM-XXX-XXXX])
-- Contributors: Add team member names and GitHub handles here
+- Group: Group 4 (BCPC201)
+- Contributors:@10347212-blip, @builder1eye
 
 ## QA & Verification Notes
 - Accessibility: Skip link, semantic landmarks, focus states, alt text on images
-- Performance / Lighthouse: Add scores after Step 4 asset replacement
-- Assets: Replace placeholder contact details and add `images/jollof.webp`, `images/waakye.webp`, and `images/shito.webp`
+- Performance / Lighthouse: Add final scores after QA check
+- Assets: Added `images/jollof.webp`, `images/waakye.webp`, and `images/shito.webp`
