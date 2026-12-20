@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery &amp; Upload | Abena Foods Ltd.</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand-link" href="index.html">Abena Foods Ltd.</a>
+      <nav aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Customer Photo Gallery</h1>
+    <form class="card" id="upload-form">
+      <label for="photo-input">Upload JPG, PNG, or WebP</label>
+      <input id="photo-input" type="file" accept="image/jpeg,image/png,image/webp">
+      <p id="upload-status" role="status" aria-live="polite"></p>
+      <button class="btn btn-secondary" type="button" id="clear-uploads">Clear Saved Previews</button>
+    </form>
+
+    <section aria-labelledby="preview-heading">
+      <h2 id="preview-heading">Saved &amp; Live Previews</h2>
+      <div class="grid grid-3" id="gallery-grid"></div>
+    </section>
+  </main>
+
+  <script src="js/upload.js" defer></script>
+</body>
+</html>
